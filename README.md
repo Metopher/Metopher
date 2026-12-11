@@ -6,7 +6,7 @@ I'm a Computer Science student at Rajagiri School of Engineering & Technology in
 
 ### Projects
 
-| | |
+| Project | What it is |
 |---|---|
 | **[ai-customer-support](https://github.com/Metopher/ai-customer-support)** | Email support agent that answers a real Gmail inbox from a knowledge base, or hands the thread to a human. Pydantic AI, Groq, Supabase, evals. |
 | **[smartqa](https://github.com/Metopher/smartqa)** | Multi-agent tool that turns a spec and a Python codebase into pytest tests, runs them and triages the failures. LangGraph, RAG with pgvector, FastAPI. |
