@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300">
+  <rect width="1280" height="300" rx="16" fill="#15171b"/>
+  <text x="80" y="128" font-family="IBM Plex Sans, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="600" fill="#f5f3ee">Christopher Paul Alapatt</text>
+  <text x="80" y="178" font-family="IBM Plex Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" fill="#a9abb1">CS student · learning AI and agentic AI</text>
+  <text x="80" y="226" font-family="IBM Plex Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#6e7179">brick by brick</text>
+  <rect x="760" y="200" width="46" height="20" rx="3" fill="#2a2d33"/>
+  <rect x="812" y="200" width="46" height="20" rx="3" fill="#2a2d33"/>
+  <rect x="864" y="200" width="46" height="20" rx="3" fill="#2a2d33"/>
+  <rect x="916" y="200" width="46" height="20" rx="3" fill="#2a2d33"/>
+  <rect x="968" y="200" width="46" height="20" rx="3" fill="#2a2d33"/>
+  <rect x="1020" y="200" width="46" height="20" rx="3" fill="#2a2d33"/>
+  <rect x="1072" y="200" width="46" height="20" rx="3" fill="#2a2d33"/>
+  <rect x="1124" y="200" width="46" height="20" rx="3" fill="#2a2d33"/>
+  <rect x="786" y="174" width="46" height="20" rx="3" fill="#2a2d33"/>
+  <rect x="838" y="174" width="46" height="20" rx="3" fill="#2a2d33"/>
+  <rect x="890" y="174" width="46" height="20" rx="3" fill="#2a2d33"/>
+  <rect x="942" y="174" width="46" height="20" rx="3" fill="#2a2d33"/>
+  <rect x="994" y="174" width="46" height="20" rx="3" fill="#2a2d33"/>
+  <rect x="1046" y="174" width="46" height="20" rx="3" fill="#2a2d33"/>
+  <rect x="1098" y="174" width="46" height="20" rx="3" fill="#2a2d33"/>
+  <rect x="760" y="148" width="46" height="20" rx="3" fill="#2a2d33"/>
+  <rect x="812" y="148" width="46" height="20" rx="3" fill="#2a2d33"/>
+  <rect x="864" y="148" width="46" height="20" rx="3" fill="#2a2d33"/>
+  <rect x="916" y="148" width="46" height="20" rx="3" fill="#2a2d33"/>
+  <rect x="786" y="122" width="46" height="20" rx="3" fill="#2a2d33"/>
+  <rect x="838" y="122" width="46" height="20" rx="3" fill="#2a2d33"/>
+  <rect x="890" y="122" width="46" height="20" rx="3" fill="#e4572e"/>
+</svg>
